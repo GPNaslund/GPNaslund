@@ -1,8 +1,9 @@
 ### Hi, I'm Gustav 👋
 
-I'm a Tech Lead at **[Velora Health](https://velora.se)**, a Swedish digital clinic.
-Before software I spent 13 years in clinical work as a naprapath, eight of them
-running my own clinic, so I build healthcare tech from both sides of the appointment.
+I've worked in healthcare for 13 years, first as a naprapath and clinic owner,
+now as Tech Lead at **[Velora Health](https://velora.se)**, a Swedish digital clinic.
+Code has been part of it the whole way, from Counter-Strike server mods as a teenager
+to the records system my clinic ran on.
 
 **What I'm into**
 - Regulated patient platforms: BankID, EHR integrations, payments, patient-data safety
